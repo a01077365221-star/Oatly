@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Oatly/static/css/main.4c09eb6d.css",
+    "main.js": "/Oatly/static/js/main.a143a6fc.js",
+    "static/media/logo.png": "/Oatly/static/media/logo.4bc28bace6eb318c284d.png",
+    "index.html": "/Oatly/index.html",
+    "main.4c09eb6d.css.map": "/Oatly/static/css/main.4c09eb6d.css.map",
+    "main.a143a6fc.js.map": "/Oatly/static/js/main.a143a6fc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c09eb6d.css",
+    "static/js/main.a143a6fc.js"
+  ]
+}
