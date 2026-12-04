@@ -1,0 +1,4 @@
+https://investors.oatly.com/image-library/  <= 상품사진들
+
+=> json에 맞춰넣기. img2.jpg
+=> 이름 및 가격 바꾸기

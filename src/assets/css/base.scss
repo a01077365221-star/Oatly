@@ -1,0 +1,20 @@
+@charset 'utf-8';
+
+$main_color:#00a178;
+$sub_color:#333;
+$base_font_size:12px;
+
+//기본서식
+*{margin:0px; padding:0px;}
+ol, ul, li{list-style: none;}
+body{
+    font-family: '맑은 고딕', arial, sans-serif;
+    font-size:$base_font_size;
+    color: $sub_color;
+}
+
+a{
+    text-decoration: none;
+    color: $sub_color;
+    font-size: $base_font_size;
+}

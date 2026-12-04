@@ -1,0 +1,27 @@
+{
+"products":[
+  {
+  "id":1,
+  "image":"img1.jpg",
+  "name":"오틀리 귀리음료 semi",
+  "price":"5000"
+  },
+  {
+    "id":2,
+    "image":"img2.jpg","name":"오틀리 초콜릿 에디션",
+    "price":"5300"
+  },
+  {
+    "id":3,
+    "image":"img3.jpg",
+    "name":"오틀리 귀리음료 오리지널",
+    "price":"5200"
+  },
+  {
+    "id":4,
+    "image":"img4.jpg",
+    "name":"오틀리 바리스타 에디션",
+    "price":"5800"
+  }
+]
+}
